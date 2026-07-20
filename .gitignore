@@ -1,0 +1,6 @@
+package/
+function.zip
+*.pyc
+__pycache__/
+payload.json
+.env

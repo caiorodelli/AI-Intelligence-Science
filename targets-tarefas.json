@@ -1,0 +1,1 @@
+[{"Id":"botpontual-tarefas","Arn":"arn:aws:lambda:us-east-1:264901105782:function:botpontual","Input":"{\"source\":\"aws.events\",\"detail-type\":\"lembrete_tarefa\"}"}]
